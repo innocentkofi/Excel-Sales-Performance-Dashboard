@@ -3,6 +3,13 @@
 
 This project focuses on analyzing sales performance using Microsoft Excel. It explores revenue, costs, profit, product performance, customer segments, sales channels, and monthly profit trends to generate meaningful business insights.
 
+## Content
+- [Project Objectives](#project-objectives)
+- [Tools Used](#tools-and-techniques-used)
+- [Key Metrics](#key-performance-indicators-kpis)
+
+
+
 ## Project Objectives
 
 - Analyze overall sales performance.
